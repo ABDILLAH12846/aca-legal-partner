@@ -1,6 +1,6 @@
 ---
 draft: false
-title: 'The no-fuss guide to upselling and cross selling'
+title: 'Ada diskon?'
 snippet: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.'
 image: { src: '/assets/blog/blog-03.jpg', alt: 'blog details' }
 publishDate: '2023-11-16 11:39'

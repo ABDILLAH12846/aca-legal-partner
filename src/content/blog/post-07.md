@@ -1,6 +1,6 @@
 ---
 draft: false
-title: 'Meet AutoManage, the best AI management tools'
+title: 'Dia ngapain?'
 snippet: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry.'
 image: { src: '/assets/blog/blog-01.jpg', alt: 'blog details' }
 publishDate: '2023-11-14 11:39'

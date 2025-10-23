@@ -1,6 +1,6 @@
 ---
 draft: false
-title: "Meet AutoManage, the best AI management tools"
+title: "Ada diskon?"
 snippet: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
 image: {
     src: "/assets/blog/blog-01.jpg",
